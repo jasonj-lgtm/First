@@ -1,0 +1,120 @@
+{
+  "schema": "t1p-cloud-asset-import/1",
+  "generated": "2026-12-17",
+  "source": "cloud render pipeline — Render Studio queue (claude.ai/artifact/WEiFRiBnGg6ZFhbiNBRmyi, collection requests)",
+  "drive_folder": { "name": "Render Queue Outputs", "id": "1uCfUytqPx-itLmgpW7XyYzA3H3BUhJdG" },
+  "notes": "Registry-shaped export of every asset the cloud pipeline produced. consent_status is 'unknown' wherever the cloud queue only tracked approver sign-off (Juan Castillo) and no consent evidence — per the Dec 17 compatibility report, treat unknown as unusable for paid until cleared.",
+  "assets": [
+    {
+      "id": "accept-kristensen-319",
+      "engine": "reveal",
+      "template_equivalent": "slider_reveal",
+      "job": "Scott Kristensen (job #319)",
+      "city": "Hillsboro",
+      "hook": "From tired to timeless — Hillsboro",
+      "created": "2026-10-12",
+      "status": "needs_approval (Juan Castillo)",
+      "consent_status": "unknown",
+      "qa": { "score": 92, "notes": "Motion on all beats, music bed, corporate teal badges, hook 6 words w/ city, gradient CTA w/ geo + reviews + CCB. Rendered on-worker in 2m37s." },
+      "files": [
+        { "kind": "reel_9x16", "repo_path": "renders/accept-kristensen-319/reveal.mp4", "drive_url": "https://drive.google.com/file/d/1fWffXYHymOHcqPWviPCz5UkPtO5txq8G/view" },
+        { "kind": "composite_4x5", "repo_path": "renders/accept-kristensen-319/composite.jpg", "drive_url": "https://drive.google.com/file/d/1c9g4uyFFkxzvmUks5mq-aqx17zEK6QRw/view" }
+      ],
+      "copyPack": {
+        "caption_ig": "Job #319, Hillsboro: from tired to timeless. Full exterior refresh — new life for the siding, trim and garage. Free estimates → link in bio. That 1 Painter Oregon · CCB #249983",
+        "caption_fb": "This Hillsboro home went from tired to timeless. Full exterior repaint by That 1 Painter Oregon — your neighbors' favorite house guests. Free estimates, zero pressure. CCB #249983",
+        "caption_linkedin": "Before/after from job #319 in Hillsboro. A disciplined exterior repaint changes how a property reads — and what it appraises at. That 1 Painter Oregon · CCB #249983 · Free estimates.",
+        "gbp_post": "Fresh exterior repaint completed in Hillsboro! Our crew took this home from tired to timeless — full siding, trim and garage refresh. Thinking about new color for your home? Estimates are always free from That 1 Painter Oregon. CCB #249983. Tap 'Get quote' to book yours.",
+        "alt_text": "Before and after of a single-story Hillsboro home: faded siding and cluttered garage above, freshly repainted exterior with new garage door below.",
+        "keywords": ["exterior painting Hillsboro OR", "house painters Hillsboro", "exterior repaint Washington County"],
+        "hashtags": ["#HillsboroOR", "#ExteriorPainting", "#BeforeAndAfter", "#PNWHomes", "#That1Painter"]
+      }
+    },
+    {
+      "id": "t1oof23yt6n49qu0kw1k",
+      "engine": "reveal",
+      "template_equivalent": "slider_reveal",
+      "job": "Todd Wycoff — kitchen island",
+      "city": "Oregon City",
+      "hook": "Oregon City kitchen — dark to slate",
+      "created": "2026-10-11",
+      "status": "needs_approval (Juan Castillo)",
+      "consent_status": "unknown",
+      "qa": { "score": 88, "notes": "Hook 6 words w/ city; corporate badges, gradient CTA, music, motion on all beats. 'Before' is a mid-prep shot with crew in frame — approver should confirm posting crew is OK. Rendered on-worker in 2m16s." },
+      "files": [
+        { "kind": "reel_9x16", "repo_path": "renders/t1oof23yt6n49qu0kw1k/reveal.mp4", "drive_url": "https://drive.google.com/file/d/1N9Ug_wQ2ToN8RVg9Ec970jQrlmHI7pAI/view" },
+        { "kind": "composite_4x5", "repo_path": "renders/t1oof23yt6n49qu0kw1k/composite.jpg", "drive_url": "https://drive.google.com/file/d/17WQ4acpu5YFHA_sDeev4j_SQVMgCRa13/view" }
+      ],
+      "copyPack": {
+        "caption_ig": "This Oregon City kitchen island went from dark and dated to a custom slate blue — cabinets, trim and all. Swipe-worthy? We think so. Free estimates → link in bio. That 1 Painter Oregon · CCB #249983",
+        "caption_fb": "Kitchen island glow-up in Oregon City! Our crew refinished this island in a custom slate blue and brightened the perimeter cabinets to a warm cream. Cabinet painting is the fastest way to a new kitchen — and estimates are always free. That 1 Painter Oregon · CCB #249983",
+        "caption_linkedin": "Cabinet refinishing from a recent Oregon City project: island in slate blue, perimeter cabinets in warm cream. A fraction of replacement cost, a fully different kitchen. That 1 Painter Oregon · CCB #249983 · Free estimates.",
+        "gbp_post": "Kitchen cabinet refinishing completed in Oregon City! We transformed this kitchen island with a custom slate blue and refreshed the surrounding cabinets in warm cream — all spray-finished for a factory-smooth result. Want a new kitchen without the remodel price? Cabinet painting is our specialty. Estimates are always free from That 1 Painter Oregon. CCB #249983. Tap 'Get quote' to book yours.",
+        "alt_text": "Before and after of an Oregon City kitchen island: masked, mid-prep dark island above; finished slate-blue island with cream cabinets and wood floors below.",
+        "keywords": ["cabinet painting Oregon City", "kitchen cabinet refinishing Clackamas County", "cabinet painters near me"],
+        "hashtags": ["#OregonCity", "#CabinetPainting", "#KitchenMakeover", "#BeforeAndAfter", "#That1Painter"]
+      }
+    },
+    {
+      "id": "clip-test-youtube",
+      "engine": "clip",
+      "job": "Clip engine test — YouTube source",
+      "city": "Oregon City",
+      "created": "2026-10-20",
+      "status": "LOST — files unrecoverable",
+      "consent_status": "unknown",
+      "qa": { "score": 90, "notes": "3 captioned clips: prep (54s), warranty (38s), paint choice (18s)." },
+      "source": { "videoLink": "https://www.youtube.com/watch?v=zl_JU4KNbH8", "opusProjectId": "P31020007iMn" },
+      "recovery": "OpusClip purged project P31020007iMn (projects expire; org now holds only Nov 18+ projects) and the signed URLs expired. Re-cut anytime from the YouTube source via the OpusClip bridge — a fresh submit, burns credits (~10 min)."
+    },
+    {
+      "id": "clip-yt-906SOVU9Iis",
+      "engine": "clip",
+      "job": "Clip — YouTube video 906SOVU9Iis (spring refresh)",
+      "city": "Oregon City",
+      "created": "2026-10-20",
+      "status": "LOST — files unrecoverable",
+      "consent_status": "unknown",
+      "qa": { "score": 88, "notes": "One 26s captioned clip from the spring-refresh video." },
+      "source": { "videoLink": "https://www.youtube.com/watch?v=906SOVU9Iis", "opusProjectId": "P31020041wCS" },
+      "recovery": "Same as clip-test-youtube: project purged, links expired; re-cut from the YouTube source."
+    },
+    {
+      "id": "styt73fa257el036khep",
+      "engine": "preview",
+      "job": "Pierce Moon — color concept",
+      "city": "Salem",
+      "color": "SW 7015 Repose Gray",
+      "colorHex": "#CCC9C0",
+      "created": "2026-10-17",
+      "status": "LOST — files unrecoverable (lived on worker-2 ephemeral storage)",
+      "consent_status": "unknown",
+      "qa": { "score": 85, "notes": "First live Gemini recolor; 'Color concept' stamp + disclaimer enforced in code." },
+      "recovery": "Re-render with tools/preview_engine.py (render_core/color_engine.py) given the source photo of the Salem home; all brand params and the full copyPack below survive.",
+      "copyPack": {
+        "caption_ig": "What would SW 7015 Repose Gray look like on YOUR house? Here's a color concept we mocked up for a Salem home. Want to see your place in a new color before committing? Free estimates → link in bio. That 1 Painter Oregon · CCB #249983",
+        "caption_fb": "Thinking about repainting but can't picture the color? We mock up color concepts like this one — SW 7015 Repose Gray on a Salem home — so you can see it before the first brushstroke. Estimates are always free. That 1 Painter Oregon · CCB #249983",
+        "caption_linkedin": "Color concept: SW 7015 Repose Gray visualized on a Salem home. Helping owners see the result before committing is part of how we remove risk from exterior repaints. That 1 Painter Oregon · CCB #249983.",
+        "gbp_post": "Can't picture your home in a new color? We create color concepts like this one — Sherwin-Williams 7015 Repose Gray on a Salem home — so you can see the result before work begins. Concept image for visualization; actual results may vary. Estimates are always free from That 1 Painter Oregon. CCB #249983. Tap 'Get quote' to start.",
+        "alt_text": "Color concept rendering of a single-story Salem home visualized in Sherwin-Williams 7015 Repose Gray.",
+        "keywords": ["exterior painting Salem OR", "house color visualizer Salem", "Repose Gray exterior"],
+        "hashtags": ["#SalemOregon", "#ReposeGray", "#ExteriorPainting", "#ColorConcept", "#That1Painter"]
+      }
+    },
+    {
+      "id": "i3q3ddfo77ieljy97hds",
+      "engine": "clip",
+      "job": "Sarah Dedonato",
+      "city": "Happy Valley",
+      "created": "2026-10-20",
+      "status": "never rendered — needs_input",
+      "consent_status": "unknown",
+      "source": { "drive_folder": { "id": "1URsbDnhMCap6CecNRo4iDYxpO8zqXO4M", "title": "Sarah/Kraig - 14111 SE Tarnahan Ct Portland OR" } },
+      "recovery": "9 job videos in the Drive folder, all 8.7–52 MB — too large for the cloud Drive pipe. On the hub this constraint disappears: pull locally, pick the best walkthrough, clip via the bridge (unlisted YouTube for OpusClip ingest)."
+    },
+    {
+      "id": "history",
+      "note": "Delivered and closed in Aug–Sep 2026, no files retained: hist-kristensen (QA 85, pipeline's first proven run), hist-wyckoff-doors (QA 89), hist-wyckoff-kitchen (QA 86), hist-moreno (QA 90, strongest reveal to date), hist-moreno-preview (preview validation, recolor matched the real painted result)."
+    }
+  ]
+}

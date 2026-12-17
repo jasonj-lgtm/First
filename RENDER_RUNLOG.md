@@ -181,3 +181,22 @@ Wycoff queue row.
   this account's CCR sessions, and no cross-session messaging tool is exposed.
   Jason must have that session push its package to this branch, or attach the
   files here, before the Thursday batch can run for real.
+
+## 2026-12-17 — Integration handoff to the hub reel builder (Jason's direction)
+- EXECUTED: capability transfer package written — docs/REEL_BUILDER_INTEGRATION.md
+  (capability inventory → hub mapping, retirement plan, standing constraints)
+  and renders/cloud_asset_import.json (registry-shaped manifest of every cloud
+  asset with Drive IDs, repo paths, QA, full copyPacks).
+- TESTED: asset rescue. Reveals accept-kristensen-319 + t1oof23yt6n49qu0kw1k
+  SAFE (repo renders/ + Drive). OpusClip projects P31020007iMn / P31020041wCS
+  PURGED from the org (oldest surviving project Nov 18) — both clip jobs lost
+  as files, re-cuttable from their YouTube sources. Salem preview
+  styt73fa257el036khep lost with worker-2 ephemeral storage; params + copyPack
+  preserved in the manifest, re-renderable via tools/preview_engine.py.
+- FIXED: RP-02 closed by discovery, not by code — the Dec 17 compatibility
+  report shows t1p_recipes.py + the catalogue live on the hub's own content
+  repo (render-studio/content). The weekly cloud batch is obsolete.
+- NEXT: on Jason's confirmation — disable trig_017vxykMXT4JawZmgdjLCq6g and
+  trig_01FmyqZMgxhMaiJMmDvL3dpx, copy GEMINI/OPUSCLIP keys off worker-2 to
+  C:\T1P\.env, suspend both workers, archive the cloud session. Last real
+  cloud render was 2026-10-20; queue empty since.
