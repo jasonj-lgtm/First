@@ -200,3 +200,15 @@ Wycoff queue row.
   trig_01FmyqZMgxhMaiJMmDvL3dpx, copy GEMINI/OPUSCLIP keys off worker-2 to
   C:\T1P\.env, suspend both workers, archive the cloud session. Last real
   cloud render was 2026-10-20; queue empty since.
+
+## 2026-12-17 — Cloud pipeline retired (Jason confirmed)
+- EXECUTED: both scheduled tasks disabled — trig_017vxykMXT4JawZmgdjLCq6g
+  (weekday drain) and trig_01FmyqZMgxhMaiJMmDvL3dpx (Thursday batch).
+- EXECUTED: both Render workers suspended — t1p-render-worker
+  (srv-db5requ7bikc73dq8f9g) and t1p-render-worker-2 (srv-db6619d9fdbs73euhus0).
+  Reversible; settings and env vars (GEMINI_API_KEY, OPUSCLIP_API_KEY on
+  worker-2) remain in the Render dashboard until copied to C:\T1P\.env.
+- EXECUTED: Studio meta/status v5 — chips marked retired, note points to the
+  integration package. Queueing in the Studio no longer triggers a render.
+- NEXT: nothing. The hub reel builder is the system of record
+  (docs/REEL_BUILDER_INTEGRATION.md). This session can be archived.
